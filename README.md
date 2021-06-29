@@ -1,7 +1,4 @@
 ### Let's connect
-
-<img alt="LinkedIn" src=”https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&labelColor=blue">
-</a>
                                                                                                              
                                                                                                                                                
                                                                                               
