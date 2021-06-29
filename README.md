@@ -1,7 +1,9 @@
 ### Let's connect
 
-<img src=”https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&labelColor=blue">
+<img alt="LinkedIn" src=”https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&labelColor=blue">
 </a>
+                                                                                                             
+                                                                                                                                               
                                                                                               
 <!--
 **nohokd/nohokd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
