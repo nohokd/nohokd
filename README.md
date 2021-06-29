@@ -4,11 +4,10 @@
                                                                                                              
                                                                                                                                                
 
-[<img alt="GitHub" src="https://img.shields.io/badge/github-%2312100E.svg?&style=for-the-badge&logo=github&logoColor=white" />](https://github.com/nohokd)
+[<img style="display:inline-block;" alt="GitHub" src="https://img.shields.io/badge/github-%2312100E.svg?&style=for-the-badge&logo=github&logoColor=white" />](https://github.com/nohokd)
   
 </p>
 
-<p><br/><br/><br/></p>
 
 ### Last posts
 
