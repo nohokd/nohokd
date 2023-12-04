@@ -6,7 +6,7 @@ My passion lies in tackling challenging projects, continually pushing myself to 
 ### Let's connect
                                                                                                              
 
-[<img align="left" alt="GitHub" src="https://img.shields.io/badge/github-%2312100E.svg?&style=for-the-badge&logo=github&logoColor=white" />](https://github.com/nohokd)
+<!--[<img align="left" alt="GitHub" src="https://img.shields.io/badge/github-%2312100E.svg?&style=for-the-badge&logo=github&logoColor=white" />](https://github.com/nohokd)-->
                                                                                                                              
   
 <p><br/><br/></p>
