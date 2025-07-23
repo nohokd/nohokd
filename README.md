@@ -4,10 +4,6 @@ My passion lies in tackling challenging projects, continually pushing myself to 
 
 Check out some books, articles, websites I have gathered over the years, you might enjoy them as well:
 [Check out](https://github.com/nohokd/knowledge-base/blob/main/bookshelf/BOOKSHELF.md)
-
-### Let's connect
-                                                                                                             
-                                                                                                                             
   
 <p><br/><br/></p>
 
