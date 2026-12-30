@@ -1,6 +1,8 @@
 Hi everyone 👋
  
-I am a software engineer at a large tech company, ex founder, ex carpenter, with a degree in law. I love coding, being challenged, learning and being wrong.
+I am a software engineer at a large tech company. Ex founder, ex carpenter, with a degree in law.
+
+I love coding, being challenged, learning and most of all, being wrong.
 
 In the age of AI, I am experimenting with software factories, high velocity workflows and fast paced delivery.
 
